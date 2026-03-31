@@ -1,0 +1,264 @@
+:root {
+  --sand: #f7efe5;
+  --peach: #f2d8c2;
+  --ink: #1f1a17;
+  --muted: #6b6259;
+  --brand: #c15f38;
+  --brand-dark: #934222;
+  --panel: rgba(255, 250, 244, 0.82);
+  --line: rgba(31, 26, 23, 0.08);
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(193, 95, 56, 0.22), transparent 28%),
+    radial-gradient(circle at right center, rgba(86, 124, 107, 0.14), transparent 24%),
+    linear-gradient(180deg, #fff8f0 0%, var(--sand) 52%, #eadccd 100%);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+.section-title,
+.hero-title {
+  font-family: "Playfair Display", serif;
+  letter-spacing: -0.03em;
+}
+
+.site-navbar {
+  background: rgba(22, 18, 16, 0.84);
+  backdrop-filter: blur(16px);
+}
+
+.navbar-brand,
+.nav-link,
+.navbar .btn {
+  color: #fff;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: #f9d6be;
+}
+
+.btn-brand {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: var(--brand-dark);
+  border-color: var(--brand-dark);
+  color: #fff;
+}
+
+.hero-section {
+  padding: 5rem 0 3rem;
+}
+
+.hero-copy,
+.panel-card,
+.footer-box,
+.product-card,
+.metric-card {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 20px 50px rgba(61, 39, 21, 0.12);
+}
+
+.hero-copy,
+.panel-card,
+.footer-box {
+  background: var(--panel);
+  backdrop-filter: blur(16px);
+  border-radius: 2rem;
+}
+
+.hero-copy {
+  padding: 2.5rem;
+}
+
+.hero-title {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+}
+
+.hero-panel {
+  position: relative;
+  min-height: 420px;
+  border-radius: 2rem;
+  overflow: hidden;
+  background: linear-gradient(160deg, rgba(19, 19, 18, 0.94), rgba(67, 50, 38, 0.85));
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.18);
+}
+
+.glass-card {
+  position: absolute;
+  inset: auto 1.5rem 1.5rem;
+  z-index: 2;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+}
+
+.badge-label {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.85rem;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(6px);
+}
+
+.shape-one {
+  width: 260px;
+  height: 260px;
+  top: 40px;
+  right: 32px;
+  background: radial-gradient(circle, rgba(239, 183, 108, 0.9), rgba(193, 95, 56, 0.08));
+}
+
+.shape-two {
+  width: 160px;
+  height: 160px;
+  bottom: 140px;
+  left: 32px;
+  background: radial-gradient(circle, rgba(104, 140, 121, 0.85), rgba(104, 140, 121, 0.05));
+}
+
+.metric-card {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem 1.1rem;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 1.25rem;
+}
+
+.metric-card span,
+.catalog-copy,
+.feature-list {
+  color: var(--muted);
+}
+
+.product-card {
+  height: 100%;
+  overflow: hidden;
+  background: rgba(255, 250, 244, 0.9);
+  border-radius: 1.75rem;
+}
+
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.product-card .card-body {
+  padding: 1.4rem;
+}
+
+.product-card .badge {
+  background: rgba(193, 95, 56, 0.12);
+  color: var(--brand-dark);
+}
+
+.price-tag {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.panel-card {
+  padding: 1.75rem;
+}
+
+.feature-list {
+  padding-left: 1.1rem;
+  line-height: 1.9;
+}
+
+.auth-modal-shell {
+  border: 0;
+  border-radius: 2rem;
+  background: #fff8f2;
+}
+
+.footer-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.cart-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cart-line img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.cart-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.empty-state {
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--muted);
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+  background-image: none;
+}
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding-top: 3rem;
+  }
+
+  .footer-box {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-copy,
+  .panel-card,
+  .footer-box {
+    border-radius: 1.4rem;
+    padding: 1.25rem;
+  }
+
+  .hero-panel {
+    min-height: 320px;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+}

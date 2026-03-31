@@ -1,0 +1,20 @@
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+  <div class="offcanvas-header">
+    <div>
+      <p class="text-uppercase small text-secondary mb-1">Session cart</p>
+      <h2 class="offcanvas-title h4 mb-0" id="cartCanvasLabel">Your order</h2>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div class="cart-items flex-grow-1" id="cartItems"></div>
+    <div class="cart-summary border-top pt-3">
+      <div class="d-flex justify-content-between mb-2">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="text-secondary small mb-3">Stored in your session cookie so your cart survives navigation while the session stays active.</p>
+      <button class="btn btn-brand w-100" type="button">Checkout</button>
+    </div>
+  </div>
+</div>
